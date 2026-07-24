@@ -13,6 +13,9 @@ about:
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/enrique-diaz-ocampo-2377121a4
+    - icon: facebook
+      text: Facebook
+      href: https://www.facebook.com/profile.php?id=61587114370086
 ---
 
 I am a PhD student in Mathematics at the **Autonomous University of the State of Morelos (UAEM), Mexico**, and a **Scientific Associate at VOX Institute**.

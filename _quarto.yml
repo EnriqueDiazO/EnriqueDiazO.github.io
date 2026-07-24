@@ -33,6 +33,10 @@ website:
       - icon: linkedin
         href: "https://www.linkedin.com/in/enrique-diaz-ocampo-2377121a4"
         aria-label: LinkedIn
+      - icon: facebook
+        href: "https://www.facebook.com/profile.php?id=61587114370086"
+        aria-label: Facebook
+
   page-footer:
     left: "© 2026 Enrique Díaz Ocampo"
     right: "Built with Quarto and hosted on GitHub Pages"
