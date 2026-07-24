@@ -1,0 +1,184 @@
+[
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Singular integral operators\nFredholm theory and index problems\nBanach algebras of operators\nBoundary value problems with shift\nCurves with geometric irregularities and cusp geometries\nWiener–Hopf and Mellin operator methods\nSymbolic operator calculus"
+  },
+  {
+    "objectID": "research.html#research-interests",
+    "href": "research.html#research-interests",
+    "title": "Research",
+    "section": "",
+    "text": "Singular integral operators\nFredholm theory and index problems\nBanach algebras of operators\nBoundary value problems with shift\nCurves with geometric irregularities and cusp geometries\nWiener–Hopf and Mellin operator methods\nSymbolic operator calculus"
+  },
+  {
+    "objectID": "research.html#doctoral-research",
+    "href": "research.html#doctoral-research",
+    "title": "Research",
+    "section": "Doctoral research",
+    "text": "Doctoral research\nWorking topic: Algebras of Singular Integral Operators with Piecewise Quasicontinuous Data on Curves with Geometric Irregularities and Their Applications.\nA central case study concerns Haseman boundary value problems with shift on pure cusp stars. This work combines operator theory, complex analysis, local principles, and symbolic computation."
+  },
+  {
+    "objectID": "research.html#research-statement",
+    "href": "research.html#research-statement",
+    "title": "Research",
+    "section": "Research statement",
+    "text": "Research statement\nAdd a concise two- or three-paragraph research statement here. It should explain:\n\nthe mathematical problem;\nwhy it matters;\nthe methods you use;\nyour current results and open directions."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Enrique Díaz Ocampo",
+    "section": "",
+    "text": "I am a PhD student in Mathematics at the Autonomous University of the State of Morelos (UAEM), Mexico, and a Scientific Associate at VOX Institute.\nMy research focuses on singular integral operators, Fredholm theory, operator algebras, boundary value problems with shift, and symbolic methods for operator calculus. I also develop scientific software and educational resources connecting mathematics, computation, and reproducible research."
+  },
+  {
+    "objectID": "index.html#current-research",
+    "href": "index.html#current-research",
+    "title": "Enrique Díaz Ocampo",
+    "section": "Current research",
+    "text": "Current research\nMy doctoral work studies algebras of singular integral operators with piecewise quasicontinuous data on curves with geometric irregularities, including Haseman-type boundary value problems with shift on cusp geometries."
+  },
+  {
+    "objectID": "index.html#selected-activities",
+    "href": "index.html#selected-activities",
+    "title": "Enrique Díaz Ocampo",
+    "section": "Selected activities",
+    "text": "Selected activities\n\nResearch in operator theory and functional analysis.\nDevelopment of symbolic and computational tools for operator calculus.\nScientific collaboration with VOX Institute.\nOrganization and outreach activities with OTTER Math Talks.\nTeaching and development of accessible mathematical materials."
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Enrique Díaz Ocampo",
+    "section": "Contact",
+    "text": "Contact\nThe most reliable ways to reach me are through my professional profiles linked above. An institutional email address can be added here before publication."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications and Preprints",
+    "section": "",
+    "text": "Add each preprint using a consistent record:\nTitle\nAuthors. Repository or journal status, year.\nPDF · DOI · Code"
+  },
+  {
+    "objectID": "publications.html#preprints",
+    "href": "publications.html#preprints",
+    "title": "Publications and Preprints",
+    "section": "",
+    "text": "Add each preprint using a consistent record:\nTitle\nAuthors. Repository or journal status, year.\nPDF · DOI · Code"
+  },
+  {
+    "objectID": "publications.html#publications",
+    "href": "publications.html#publications",
+    "title": "Publications and Preprints",
+    "section": "Publications",
+    "text": "Publications\nPublications will be listed here in reverse chronological order."
+  },
+  {
+    "objectID": "publications.html#talks-and-presentations",
+    "href": "publications.html#talks-and-presentations",
+    "title": "Publications and Preprints",
+    "section": "Talks and presentations",
+    "text": "Talks and presentations\n\nAdd invited talks, seminars, conference presentations, and doctoral tutorials.\nInclude the date, event, institution, and links to slides or recordings when available.\n\n\n\n\n\n\n\nNote\n\n\n\nReplace every # placeholder with a real link before publishing the final version."
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Algebra and precalculus\nMathematical analysis\nFunctional analysis and operator theory\nScientific programming with Python and R\nReproducible research"
+  },
+  {
+    "objectID": "teaching.html#teaching-interests",
+    "href": "teaching.html#teaching-interests",
+    "title": "Teaching",
+    "section": "",
+    "text": "Algebra and precalculus\nMathematical analysis\nFunctional analysis and operator theory\nScientific programming with Python and R\nReproducible research"
+  },
+  {
+    "objectID": "teaching.html#educational-materials",
+    "href": "teaching.html#educational-materials",
+    "title": "Teaching",
+    "section": "Educational materials",
+    "text": "Educational materials\nThis section will contain lecture notes, exercises, solved examples, Cornell notes, CPI materials, tutorials, and selected presentations."
+  },
+  {
+    "objectID": "teaching.html#accessibility",
+    "href": "teaching.html#accessibility",
+    "title": "Teaching",
+    "section": "Accessibility",
+    "text": "Accessibility\nTeaching materials are designed with readable typography, explicit notation, structured explanations, and accessible alternatives whenever possible."
+  },
+  {
+    "objectID": "outreach.html",
+    "href": "outreach.html",
+    "title": "Outreach and Service",
+    "section": "",
+    "text": "I contribute to OTTER Math Talks, an initiative that connects mathematicians and shares accessible research conversations with a broad audience."
+  },
+  {
+    "objectID": "outreach.html#otter-math-talks",
+    "href": "outreach.html#otter-math-talks",
+    "title": "Outreach and Service",
+    "section": "",
+    "text": "I contribute to OTTER Math Talks, an initiative that connects mathematicians and shares accessible research conversations with a broad audience."
+  },
+  {
+    "objectID": "outreach.html#mathematical-communication",
+    "href": "outreach.html#mathematical-communication",
+    "title": "Outreach and Service",
+    "section": "Mathematical communication",
+    "text": "Mathematical communication\nMy outreach interests include:\n\nconnecting early-career mathematicians;\nmaking specialized mathematics more visible;\ncreating explanatory visual and computational materials;\nsupporting open and reproducible mathematical work."
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "PhD student in Mathematics, Autonomous University of the State of Morelos (UAEM), Mexico.\nScientific Associate, VOX Institute.\n\n\n\n\nAdd degrees, institutions, dates, thesis titles, and supervisors here.\n\n\n\nAdd research appointments, collaborations, visits, projects, and grants here.\n\n\n\nAdd a compact academic record here, while keeping the detailed entries on the Publications page.\n\n\n\nPlace your current PDF CV at:\nfiles/Enrique_Diaz_Ocampo_CV.pdf\nThen replace this paragraph with:\n[Download my CV](files/Enrique_Diaz_Ocampo_CV.pdf)"
+  },
+  {
+    "objectID": "cv.html#enrique-díaz-ocampo",
+    "href": "cv.html#enrique-díaz-ocampo",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "PhD student in Mathematics, Autonomous University of the State of Morelos (UAEM), Mexico.\nScientific Associate, VOX Institute.\n\n\n\n\nAdd degrees, institutions, dates, thesis titles, and supervisors here.\n\n\n\nAdd research appointments, collaborations, visits, projects, and grants here.\n\n\n\nAdd a compact academic record here, while keeping the detailed entries on the Publications page.\n\n\n\nPlace your current PDF CV at:\nfiles/Enrique_Diaz_Ocampo_CV.pdf\nThen replace this paragraph with:\n[Download my CV](files/Enrique_Diaz_Ocampo_CV.pdf)"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Scientific Software",
+    "section": "",
+    "text": "A Python-based research codebase for representing operators, transformations, kernels, assumptions, and certified symbolic deductions in operator theory."
+  },
+  {
+    "objectID": "projects.html#symbolic-operator-calculus",
+    "href": "projects.html#symbolic-operator-calculus",
+    "title": "Scientific Software",
+    "section": "",
+    "text": "A Python-based research codebase for representing operators, transformations, kernels, assumptions, and certified symbolic deductions in operator theory."
+  },
+  {
+    "objectID": "projects.html#math-knowledge-base",
+    "href": "projects.html#math-knowledge-base",
+    "title": "Scientific Software",
+    "section": "Math Knowledge Base",
+    "text": "Math Knowledge Base\nA mathematical knowledge-management system for definitions, theorems, examples, sources, Cornell notes, and CPI learning materials with LaTeX support."
+  },
+  {
+    "objectID": "projects.html#waveform-lab",
+    "href": "projects.html#waveform-lab",
+    "title": "Scientific Software",
+    "section": "Waveform Lab",
+    "text": "Waveform Lab\nAn interface for reviewing, segmenting, annotating, and validating audio data in scientific workflows."
+  },
+  {
+    "objectID": "projects.html#statistical-and-multimodal-analysis",
+    "href": "projects.html#statistical-and-multimodal-analysis",
+    "title": "Scientific Software",
+    "section": "Statistical and multimodal analysis",
+    "text": "Statistical and multimodal analysis\nReproducible workflows in R and Python for MOFA2, DIABLO, robust imputation, interactive reporting, and scientific visualization.\n\n\n\n\n\n\nTip\n\n\n\nFor every public project, add a GitHub link, a screenshot, its scientific purpose, its current status, and clear installation instructions."
+  }
+]

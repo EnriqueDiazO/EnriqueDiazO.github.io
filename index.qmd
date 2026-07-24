@@ -1,0 +1,36 @@
+---
+title: "Enrique Díaz Ocampo"
+subtitle: "Mathematics · Operator Theory · Scientific Computing"
+image: images/profile-placeholder.svg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 13em
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/EnriqueDiazO
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/enrique-diaz-ocampo-2377121a4
+---
+
+I am a PhD student in Mathematics at the **Autonomous University of the State of Morelos (UAEM), Mexico**, and a **Scientific Associate at VOX Institute**.
+
+My research focuses on singular integral operators, Fredholm theory, operator algebras, boundary value problems with shift, and symbolic methods for operator calculus. I also develop scientific software and educational resources connecting mathematics, computation, and reproducible research.
+
+## Current research
+
+My doctoral work studies algebras of singular integral operators with piecewise quasicontinuous data on curves with geometric irregularities, including Haseman-type boundary value problems with shift on cusp geometries.
+
+## Selected activities
+
+- Research in operator theory and functional analysis.
+- Development of symbolic and computational tools for operator calculus.
+- Scientific collaboration with VOX Institute.
+- Organization and outreach activities with OTTER Math Talks.
+- Teaching and development of accessible mathematical materials.
+
+## Contact
+
+The most reliable ways to reach me are through my professional profiles linked above. An institutional email address can be added here before publication.

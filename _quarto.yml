@@ -1,0 +1,49 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - .nojekyll
+    - files/**
+
+website:
+  title: "Enrique Díaz Ocampo"
+  site-url: "https://enriquediazo.github.io"
+  description: "Academic homepage of Enrique Díaz Ocampo"
+  search: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: projects.qmd
+        text: Software
+      - href: teaching.qmd
+        text: Teaching
+      - href: outreach.qmd
+        text: Outreach
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: github
+        href: "https://github.com/EnriqueDiazO"
+        aria-label: GitHub
+      - icon: linkedin
+        href: "https://www.linkedin.com/in/enrique-diaz-ocampo-2377121a4"
+        aria-label: LinkedIn
+  page-footer:
+    left: "© 2026 Enrique Díaz Ocampo"
+    right: "Built with Quarto and hosted on GitHub Pages"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    link-external-icon: true
+    link-external-newwindow: true
+
+execute:
+  freeze: auto

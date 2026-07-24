@@ -1,0 +1,32 @@
+---
+title: "Curriculum Vitae"
+---
+
+## Enrique Díaz Ocampo
+
+### Current positions
+
+- PhD student in Mathematics, Autonomous University of the State of Morelos (UAEM), Mexico.
+- Scientific Associate, VOX Institute.
+
+### Education
+
+Add degrees, institutions, dates, thesis titles, and supervisors here.
+
+### Research experience
+
+Add research appointments, collaborations, visits, projects, and grants here.
+
+### Publications and talks
+
+Add a compact academic record here, while keeping the detailed entries on the Publications page.
+
+### Download
+
+Place your current PDF CV at:
+
+`files/Enrique_Diaz_Ocampo_CV.pdf`
+
+Then replace this paragraph with:
+
+`[Download my CV](files/Enrique_Diaz_Ocampo_CV.pdf)`

@@ -1,0 +1,7 @@
+/.quarto/
+/_site/
+/.cache/
+*.aux
+*.log
+
+**/*.quarto_ipynb

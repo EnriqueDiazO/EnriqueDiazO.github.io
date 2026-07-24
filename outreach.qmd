@@ -1,0 +1,16 @@
+---
+title: "Outreach and Service"
+---
+
+## OTTER Math Talks
+
+I contribute to OTTER Math Talks, an initiative that connects mathematicians and shares accessible research conversations with a broad audience.
+
+## Mathematical communication
+
+My outreach interests include:
+
+- connecting early-career mathematicians;
+- making specialized mathematics more visible;
+- creating explanatory visual and computational materials;
+- supporting open and reproducible mathematical work.

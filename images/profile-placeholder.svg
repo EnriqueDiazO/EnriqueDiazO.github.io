@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-labelledby="title desc">
+  <title id="title">Profile placeholder for Enrique Díaz Ocampo</title>
+  <desc id="desc">Circular academic profile placeholder with the initials EDO.</desc>
+  <rect width="500" height="500" rx="250" fill="#edf2f7"/>
+  <circle cx="250" cy="190" r="92" fill="#163a5f" opacity="0.18"/>
+  <path d="M92 455c18-101 78-151 158-151s140 50 158 151" fill="#163a5f" opacity="0.18"/>
+  <text x="250" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="92" font-weight="700" fill="#163a5f">EDO</text>
+</svg>

@@ -1,0 +1,24 @@
+---
+title: "Publications and Preprints"
+---
+
+## Preprints
+
+Add each preprint using a consistent record:
+
+**Title**  
+Authors. *Repository or journal status*, year.  
+[PDF](#) · [DOI](#) · [Code](#)
+
+## Publications
+
+Publications will be listed here in reverse chronological order.
+
+## Talks and presentations
+
+- Add invited talks, seminars, conference presentations, and doctoral tutorials.
+- Include the date, event, institution, and links to slides or recordings when available.
+
+::: {.callout-note}
+Replace every `#` placeholder with a real link before publishing the final version.
+:::

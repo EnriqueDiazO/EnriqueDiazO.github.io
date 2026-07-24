@@ -1,0 +1,23 @@
+---
+title: "Scientific Software"
+---
+
+## Symbolic Operator Calculus
+
+A Python-based research codebase for representing operators, transformations, kernels, assumptions, and certified symbolic deductions in operator theory.
+
+## Math Knowledge Base
+
+A mathematical knowledge-management system for definitions, theorems, examples, sources, Cornell notes, and CPI learning materials with LaTeX support.
+
+## Waveform Lab
+
+An interface for reviewing, segmenting, annotating, and validating audio data in scientific workflows.
+
+## Statistical and multimodal analysis
+
+Reproducible workflows in R and Python for MOFA2, DIABLO, robust imputation, interactive reporting, and scientific visualization.
+
+::: {.callout-tip}
+For every public project, add a GitHub link, a screenshot, its scientific purpose, its current status, and clear installation instructions.
+:::

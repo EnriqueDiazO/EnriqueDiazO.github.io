@@ -1,0 +1,19 @@
+---
+title: "Teaching"
+---
+
+## Teaching interests
+
+- Algebra and precalculus
+- Mathematical analysis
+- Functional analysis and operator theory
+- Scientific programming with Python and R
+- Reproducible research
+
+## Educational materials
+
+This section will contain lecture notes, exercises, solved examples, Cornell notes, CPI materials, tutorials, and selected presentations.
+
+## Accessibility
+
+Teaching materials are designed with readable typography, explicit notation, structured explanations, and accessible alternatives whenever possible.
