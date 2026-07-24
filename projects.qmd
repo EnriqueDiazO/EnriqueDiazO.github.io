@@ -1,8 +1,7 @@
 ---
-
 title: "Scientific Software"
 description: "Selected public research software, scientific computing tools, and reproducible educational resources."
----------------------------------------------------------------------------------------------------------------------
+---
 
 I develop research software at the intersection of mathematics, scientific computing, acoustic analysis, and reproducible data workflows. The projects presented on this page are publicly available through my [GitHub profile](https://github.com/EnriqueDiazO).
 
