@@ -36,6 +36,9 @@ website:
       - icon: facebook
         href: "https://www.facebook.com/profile.php?id=61587114370086"
         aria-label: Facebook
+      - icon: instagram
+        href: "https://www.instagram.com/diazocampo2020/"
+        aria-label: Instagram
 
   page-footer:
     left: "© 2026 Enrique Díaz Ocampo"

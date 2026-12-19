@@ -16,6 +16,9 @@ about:
     - icon: facebook
       text: Facebook
       href: https://www.facebook.com/profile.php?id=61587114370086
+    - icon: instagram
+      text: Instagram
+      href: https://www.instagram.com/diazocampo2020/
 ---
 
 I am a PhD student in Mathematics at the **Autonomous University of the State of Morelos (UAEM), Mexico**, and a **Scientific Associate at VOX Institute**.
