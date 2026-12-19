@@ -58,30 +58,30 @@
   {
     "objectID": "publications.html",
     "href": "publications.html",
-    "title": "Publications and Preprints",
+    "title": "Publications and Talks",
     "section": "",
-    "text": "Add each preprint using a consistent record:\nTitle\nAuthors. Repository or journal status, year.\nPDF · DOI · Code"
-  },
-  {
-    "objectID": "publications.html#preprints",
-    "href": "publications.html#preprints",
-    "title": "Publications and Preprints",
-    "section": "",
-    "text": "Add each preprint using a consistent record:\nTitle\nAuthors. Repository or journal status, year.\nPDF · DOI · Code"
+    "text": "ORCID iD 0000-0002-4021-4885"
   },
   {
     "objectID": "publications.html#publications",
     "href": "publications.html#publications",
-    "title": "Publications and Preprints",
+    "title": "Publications and Talks",
     "section": "Publications",
-    "text": "Publications\nPublications will be listed here in reverse chronological order."
+    "text": "Publications\n\n2026\n\nBioRemmer: un pipeline bioinformático para la identificación del perfil funcional de la biodegradación microbiana de plásticos Cano-Sánchez, J., Méndez-Tenorio, A., Maldonado-Rodríguez, R., Díaz-Ocampo, E., & Larios-Serrato, V.\nJournal of Bioengineering and Biomedicine Research 10(2), 17–30.\nDOI · Article · PDF · Code\n\n2025\n\nGender Recognition of Teen and Adult Voices in Non-Tonal and Tonal Languages in Uncontrolled Environments Enrique Díaz-Ocampo, Areli Karina Martínez-Tapia, Andrea Magadán-Salazar, Raúl Pinto-Elías, Máximo López-Sánchez, and Yael Bensoussan\nComputación y Sistemas 29(1), 353–364.\nDOI · Article · PDF\n\n2023\n\nAn Overview of Gender Recognition Systems Using Acoustic Voice Analysis Enrique Díaz-Ocampo, Andrea Magadán-Salazar, Raúl Pinto-Elías, and Máximo López-Sánchez\nResearch in Computing Science 152(4), 7–15.\nArticle · PDF\n\n2022\n\nOptimal control for a bone metastasis with radiotherapy model using a linear objective functional A. Camacho, E. Díaz-Ocampo, and S. Jerez\nMathematical Modelling of Natural Phenomena 17, Article 32.\nDOI · PDF"
   },
   {
     "objectID": "publications.html#talks-and-presentations",
     "href": "publications.html#talks-and-presentations",
-    "title": "Publications and Preprints",
+    "title": "Publications and Talks",
     "section": "Talks and presentations",
-    "text": "Talks and presentations\n\nAdd invited talks, seminars, conference presentations, and doctoral tutorials.\nInclude the date, event, institution, and links to slides or recordings when available.\n\n\n\n\n\n\n\nNote\n\n\n\nReplace every # placeholder with a real link before publishing the final version."
+    "text": "Talks and presentations\n\n2026\n\nOctober 20\n\nDe curvas irregulares a operadores: una mirada a los problemas de frontera con singularidades Conference presentation · 59 Congreso Nacional de la Sociedad Matemática Mexicana\nWith Yuriy Karlovych · Program (PDF)\n\nSeptember 10\n\nÁlgebras de Operadores Integrales Singulares con Datos Cuasicontinuos a Trozos en Curvas con Irregularidades Geométricas y sus Aplicaciones Seminar talk · AGATA — Análisis, Geometría, Álgebra, Topología y Anexos\nUnidad Cuernavaca del Instituto de Matemáticas, UNAM · Announcement\n\n\n\n\n2022\n\nOctober 29\n\nAn Overview of Gender Recognition Systems Using Acoustic Voice Analysis Conference presentation · 21st Mexican International Conference on Artificial Intelligence (MICAI 2022)\nInstituto Tecnológico y de Estudios Superiores de Monterrey\n\nOctober 28\n\nImportancia del desarrollo de la investigación en el área de matemáticas y su aplicación en la realidad virtual Lecture for students\n\nOctober 25\n\nSistemas que detectan el género a través de la voz: introducción, desarrollo y tendencias actuales Lecture · Instituto Tecnológico de Zacatepec\n\nSeptember 23\n\nSistemas que detectan el género a través de la voz: introducción, desarrollo y tendencias actuales Seminar talk · Laboratorio de Sistemas Complejos, Universidad Autónoma del Estado de Morelos\n\nAugust 16\n\nReconocimiento de género mediante el análisis acústico de voz Conference participation with a poster · Computational Intelligence Society\n\n\n\n\n2019\n\nNovember 27\n\nTaller de desarrollo del pensamiento matemático Workshop · Universidad Internacional (UNINTER)\n\n\n\n\n2017\n\nOctober 23\n\nLa segmentación de imágenes digitales como un problema de optimización Conference presentation · 50 Congreso Nacional de la Sociedad Matemática Mexicana\nWith Ana Lizbeth Cortés Cortés and Carlos Guillén Galván · Program (PDF)"
+  },
+  {
+    "objectID": "publications.html#research-datasets",
+    "href": "publications.html#research-datasets",
+    "title": "Publications and Talks",
+    "section": "Research datasets",
+    "text": "Research datasets\n\n2026\n\nBridge2AI-Voice: An ethically-sourced, diverse voice dataset linked to health information Yael Bensoussan, Alexandros Sigaras, Anais Rameau, …, Enrique Diaz-Ocampo, …, Satrajit Ghosh\nPhysioNet, version 4.0.0.\nDataset and authors · DOI\n\n2026\n\nBridge2AI-Voice Pediatric Dataset Yael Bensoussan, Alexandros Sigaras, Anais Rameau, …, Enrique Diaz-Ocampo, …, Satrajit Ghosh\nPhysioNet, version 2.0.0.\nDataset and authors · DOI"
   },
   {
     "objectID": "teaching.html",

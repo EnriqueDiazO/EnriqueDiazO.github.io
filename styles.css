@@ -32,3 +32,68 @@ h1, h2, h3 {
 footer.footer {
   border-top: 1px solid #dfe5ec;
 }
+
+/* Dates and their corresponding citations or presentations. */
+.academic-records dl {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  gap: 1.5rem 1rem;
+  margin-top: 1.25rem;
+}
+
+#talks-and-presentations dl {
+  grid-template-columns: 7rem minmax(0, 1fr);
+}
+
+.academic-records dt {
+  color: var(--academic-blue);
+  font-variant-numeric: tabular-nums;
+}
+
+.academic-records dt::after {
+  content: "";
+  display: block;
+  width: 1.5rem;
+  margin-top: 0.35rem;
+  border-bottom: 2px solid var(--academic-gold);
+}
+
+.academic-records dd,
+.academic-records dd p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+.academic-records dd a {
+  display: inline-block;
+}
+
+.academic-records dd strong {
+  white-space: nowrap;
+}
+
+.academic-records .record-title {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--academic-blue);
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+@media (max-width: 575.98px) {
+  .academic-records dl {
+    display: block;
+  }
+
+  .academic-records dt {
+    margin: 1.5rem 0 0.4rem;
+    padding-left: 0.6rem;
+    border-left: 3px solid var(--academic-gold);
+  }
+
+  .academic-records dt::after {
+    display: none;
+  }
+}

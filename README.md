@@ -4,6 +4,8 @@ Starter source for a Quarto academic website hosted at:
 
 `https://enriquediazo.github.io`
 
+See [Maintaining publications and talks](_publications.md) for entry formats, sources and open questions.
+
 ## 1. Repository name
 
 The GitHub repository must be named exactly:
