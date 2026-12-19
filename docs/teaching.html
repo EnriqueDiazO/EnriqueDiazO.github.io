@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Enrique Díaz Ocampo’s probability notes in R, Python notebooks, and university courses in mathematics and artificial intelligence.">
 
 <title>Teaching – Enrique Díaz Ocampo</title>
 <style>
@@ -155,10 +156,11 @@ ul.task-list li input[type="checkbox"] {
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
-  <ul>
-  <li><a href="#teaching-interests" id="toc-teaching-interests" class="nav-link active" data-scroll-target="#teaching-interests">Teaching interests</a></li>
-  <li><a href="#educational-materials" id="toc-educational-materials" class="nav-link" data-scroll-target="#educational-materials">Educational materials</a></li>
-  <li><a href="#accessibility" id="toc-accessibility" class="nav-link" data-scroll-target="#accessibility">Accessibility</a></li>
+  <ul class="collapse">
+  <li><a href="#educational-materials" id="toc-educational-materials" class="nav-link active" data-scroll-target="#educational-materials">Probability projects in R</a></li>
+  <li><a href="#python-and-neural-networks" id="toc-python-and-neural-networks" class="nav-link" data-scroll-target="#python-and-neural-networks">Python and neural networks</a></li>
+  <li><a href="#teaching-experience" id="toc-teaching-experience" class="nav-link" data-scroll-target="#teaching-experience">Teaching experience</a></li>
+  <li><a href="#teaching-interests" id="toc-teaching-interests" class="nav-link" data-scroll-target="#teaching-interests">Teaching interests</a></li>
   </ul>
 </nav>
     </div>
@@ -184,23 +186,91 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="teaching-interests" class="level2">
-<h2 class="anchored" data-anchor-id="teaching-interests">Teaching interests</h2>
+<p>I teach mathematics, data science and artificial intelligence. My probability projects ask students to choose which observations to count, explain their choice and check the result in R.</p>
+<section id="educational-materials" class="level2">
+<h2 class="anchored" data-anchor-id="educational-materials">Probability projects in R</h2>
+<p>Start with my <a href="https://github.com/EnriqueDiazO/ProbabilityOneVar/blob/main/filtrado_datasets/Ejemplos_filtrado.Rmd">guide to filtering and transforming data</a>. The Spanish-language notes, datasets and R scripts are available in <a href="https://github.com/EnriqueDiazO/ProbabilityOneVar">ProbabilityOneVar</a> and <a href="https://github.com/EnriqueDiazO/ProbabilityMultiVar">ProbabilityMultiVar</a>.</p>
+<section id="random-variables-and-distributions" class="level3">
+<h3 class="anchored" data-anchor-id="random-variables-and-distributions">Random variables and distributions</h3>
 <ul>
-<li>Algebra and precalculus</li>
-<li>Mathematical analysis</li>
-<li>Functional analysis and operator theory</li>
-<li>Scientific programming with Python and R</li>
-<li>Reproducible research</li>
+<li><a href="https://github.com/EnriqueDiazO/ProbabilityOneVar/blob/main/reportes/Proy_Salarios/Variables_aleatorias.md">Minimum wages in Mexico</a> · Pick an occupation at random and record its minimum wage. Compare the <a href="https://github.com/EnriqueDiazO/ProbabilityOneVar/tree/main/reportes/Proy_Salarios/images">wage histograms</a> for the northern border region and the rest of Mexico.</li>
+<li><a href="https://github.com/EnriqueDiazO/ProbabilityOneVar/blob/main/reportes/Proy_Precios/Precios.md">Consumer prices</a> · Use price data from Mexico’s national statistics institute (INEGI) to build <a href="https://github.com/EnriqueDiazO/ProbabilityOneVar/tree/main/reportes/Proy_Precios/images">histograms</a> for everyday goods such as eggs, milk and avocados.</li>
 </ul>
 </section>
-<section id="educational-materials" class="level2">
-<h2 class="anchored" data-anchor-id="educational-materials">Educational materials</h2>
-<p>This section will contain lecture notes, exercises, solved examples, Cornell notes, CPI materials, tutorials, and selected presentations.</p>
+<section id="conditional-probability" class="level3">
+<h3 class="anchored" data-anchor-id="conditional-probability">Conditional probability</h3>
+<div class="startup-example">
+<p><strong>How many startups are profitable?</strong></p>
+<p>In the <a href="https://github.com/EnriqueDiazO/ProbabilityOneVar/blob/be42dadf54a560d7a557267b01231ea4515b68a4/datasets/startup_data_limpio.csv">dataset</a>, 216 of 500 startups are profitable. How does that proportion change if you consider only companies with a given number of funding rounds?</p>
+<div class="startup-comparison">
+  <span>All startups</span>
+  <progress aria-hidden="true" max="500" value="216"></progress>
+  <span>216 of 500 <strong>43.2%</strong></span>
+  <select id="rounds" aria-label="Number of funding rounds" disabled="">
+    <option data-count="45" data-total="109">1 round</option>
+    <option data-count="46" data-total="97">2 rounds</option>
+    <option data-count="42" data-total="105" selected="">3 rounds</option>
+    <option data-count="27" data-total="84">4 rounds</option>
+    <option data-count="56" data-total="105">5 rounds</option>
+  </select>
+  <progress id="group-share" aria-hidden="true" max="105" value="42"></progress>
+  <output for="rounds" id="group-result">42 of 105 <strong>40.0%</strong></output>
+</div>
+<script>
+  const rounds = document.getElementById("rounds");
+  rounds.disabled = false;
+  rounds.addEventListener("change", () => {
+    const { count, total } = rounds.selectedOptions[0].dataset;
+    const bar = document.getElementById("group-share");
+    bar.max = total;
+    bar.value = count;
+    const percent = document.createElement("strong");
+    percent.textContent = (100 * count / total).toFixed(1) + "%";
+    document.getElementById("group-result").replaceChildren(count + " of " + total + " ", percent);
+  });
+</script>
+<p>For each selection, divide the number of profitable startups by <strong>the total number in that group</strong>. <a href="https://github.com/EnriqueDiazO/ProbabilityOneVar/blob/main/reportes/Proy_Startup_Data/03_Analisis_Probabilidad.Rmd">See the R analysis</a>.</p>
+</div>
+<p>Try the same reasoning with these R Markdown reports.</p>
+<ul>
+<li><a href="https://github.com/EnriqueDiazO/ProbabilityOneVar/blob/main/reportes/Proy_Education_Career_Success/03_Analisis_Probabilidad.Rmd">Education and careers</a> · How does career satisfaction vary across university ranking bands?</li>
+<li><a href="https://github.com/EnriqueDiazO/ProbabilityOneVar/blob/main/reportes/Proy_Oral_Cancer_Prediction/03_Analisis_Probabilidad.Rmd">Oral cancer dataset</a> · What proportion of records in each tobacco-use group indicate an early diagnosis?</li>
+<li><a href="https://github.com/EnriqueDiazO/ProbabilityMultiVar/blob/main/reportes/Proy_Airbnb/03_Analisis_Probabilidad.Rmd">Airbnb in Mexico City</a> · How does the mix of room types differ across Cuauhtémoc, Álvaro Obregón and Azcapotzalco?</li>
+<li><a href="https://github.com/EnriqueDiazO/ProbabilityMultiVar/blob/main/reportes/Proy_Imdb/03_Analisis_Probabilidad.Rmd">IMDb films</a> · How does the distribution of box office revenue change across production budgets?</li>
+</ul>
 </section>
-<section id="accessibility" class="level2">
-<h2 class="anchored" data-anchor-id="accessibility">Accessibility</h2>
-<p>Teaching materials are designed with readable typography, explicit notation, structured explanations, and accessible alternatives whenever possible.</p>
+</section>
+<section id="python-and-neural-networks" class="level2">
+<h2 class="anchored" data-anchor-id="python-and-neural-networks">Python and neural networks</h2>
+<p>In my <a href="https://github.com/EnriqueDiazO/DI105_Semana13_Tkinter">DI105 laboratory</a>, students can change an attention mask and inspect how it affects the attention weights in a Transformer. The <a href="https://github.com/EnriqueDiazO/DI105_Semana13_Tkinter/blob/main/00_NOTAS/DI105_Semana_13_Guia_Principal.pdf">guide (PDF)</a> walks through the calculations in the <a href="https://github.com/EnriqueDiazO/DI105_Semana13_Tkinter/tree/main/01_NOTEBOOKS">four Jupyter notebooks</a>.</p>
+<div id="accessibility">
+<p>The <a href="https://github.com/EnriqueDiazO/DI105_Semana13_Tkinter#videoteca">video library</a> pairs each demonstration with Spanish subtitles and written notes. You can follow the examples in print or replay them step by step.</p>
+</div>
+</section>
+<section id="teaching-experience" class="level2 academic-records chronology">
+<h2 class="academic-records chronology anchored" data-anchor-id="teaching-experience">Teaching experience</h2>
+<dl>
+<dt>2024–present</dt>
+<dd>
+<span class="record-title">Colegio Universitario Científico de Datos (COCID)</span> I designed and teach the <a href="https://cocid.mx/diplomado-ciencia-de-datos-python/">Data Science with Python diploma program</a>. Its five modules take students from Python fundamentals to statistical analysis and machine learning. I also teach graduate courses in AI research methods and virtual and augmented reality.
+</dd>
+<dt>July 2026</dt>
+<dd>
+<span class="record-title">Universidad Autónoma del Estado de Morelos (UAEM)</span> I taught a 20-hour preparatory course for students entering the undergraduate Artificial Intelligence program at the Centro de Investigación en Ciencias.
+</dd>
+<dt>Feb–Jul 2024</dt>
+<dd>
+<span class="record-title">El Colegio de Morelos</span> As a full-time lecturer, I taught undergraduates and led outreach activities on applications of artificial intelligence in the social sciences.
+</dd>
+<dt>2019–2021</dt>
+<dd>
+<span class="record-title">Universidad Internacional (UNINTER)</span> I taught Physics I, Differential and Integral Calculus, Statistical Analysis, Numerical Methods and Differential Equations. I also led a <a href="./publications.html#talks-2019">mathematical thinking workshop</a> and designed online courses using Google Colab.
+</dd>
+</dl>
+</section>
+<section id="teaching-interests" class="level2">
+<h2 class="anchored" data-anchor-id="teaching-interests">Teaching interests</h2>
+<p>My teaching interests include algebra, precalculus, mathematical analysis, functional analysis and operator theory. In probability and statistics, I am especially interested in how students can use Python and R to reproduce an analysis.</p>
 
 
 </section>

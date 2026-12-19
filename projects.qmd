@@ -3,7 +3,7 @@ title: "Scientific Software"
 description: "Selected public research software, scientific computing tools, and reproducible educational resources."
 ---
 
-I develop research software at the intersection of mathematics, scientific computing, acoustic analysis, and reproducible data workflows. The projects presented on this page are publicly available through my [GitHub profile](https://github.com/EnriqueDiazO).
+I develop research software at the intersection of mathematics, scientific computing, acoustic analysis, and reproducible data workflows. My [GitHub profile](https://github.com/EnriqueDiazO) hosts the public repositories. The [Teaching page](teaching.qmd#educational-materials) links to individual probability projects and their datasets.
 
 ## Featured projects
 
@@ -92,8 +92,9 @@ pip install -r requirements.txt
 * [Manim Figures for Böttcher–Karlovich](https://github.com/EnriqueDiazO/manim-figures-bk) — mathematical-animation experiments for concepts related to operator theory.
 * [Probability in One Variable](https://github.com/EnriqueDiazO/ProbabilityOneVar) — reproducible materials on univariate probability distributions and simulations.
 * [Probability in Multiple Variables](https://github.com/EnriqueDiazO/ProbabilityMultiVar) — examples and analyses involving relationships among multiple random variables.
-* [Python Data Science Diploma](https://github.com/EnriqueDiazO/diplomadopython) — structured teaching material for scientific programming and data analysis with Python.
+* [Python Data Science Diploma](https://cocid.mx/diplomado-ciencia-de-datos-python/) — my five-module program at COCID, from Python fundamentals to data analysis and machine learning.
 * [UML Diagram Creator](https://github.com/EnriqueDiazO/UMLDiagramCreator) — Python utilities for creating software and system diagrams.
 
 ::: {.callout-note}
 Additional research repositories will be included here only after their code, documentation, data policy, and installation procedure are ready for public release.
+:::

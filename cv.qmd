@@ -1,26 +1,67 @@
 ---
 title: "Curriculum Vitae"
+subtitle: "[Enrique Díaz Ocampo]{#enrique-díaz-ocampo}"
+description-meta: "Academic CV of Enrique Díaz Ocampo, with research and teaching appointments, education, theses, publications and distinctions."
 ---
 
-## Enrique Díaz Ocampo
+::: {#download .cv-links}
+[Download CV (PDF, 2 pages)](files/Enrique_Diaz_Ocampo_CV.pdf){.btn .btn-primary download="Enrique_Diaz_Ocampo_CV.pdf"}
+[ORCID iD 0000-0002-4021-4885](https://orcid.org/0000-0002-4021-4885)
+:::
 
-### Current positions
+## Current positions
 
-- PhD student in Mathematics, Autonomous University of the State of Morelos (UAEM), Mexico.
-- Scientific Associate, VOX Institute.
+- **PhD student in Mathematics** at the Centro de Investigación en Ciencias (CInC), Universidad Autónoma del Estado de Morelos (UAEM), Mexico.
+- **Scientific Associate** at the [VOX Institute](https://www.vox-institute.ch/eng/about-us/), Geneva, Switzerland, working on acoustic voice analysis.
+- **Lecturer and Python instructor** at the Colegio Universitario Científico de Datos (COCID), Mexico, since 2024.
 
-### Education
+## Education {.academic-records .chronology}
 
-Add degrees, institutions, dates, thesis titles, and supervisors here.
+2026–present
+:   [PhD in Sciences (Mathematics), in progress]{.record-title}
+    CInC, Universidad Autónoma del Estado de Morelos. I study [singular integral operators on curves with geometric irregularities](research.qmd#doctoral-research) under the supervision of [Yuriy Karlovych](https://www.acmor.org/perfiles/dr-yuriy-karlovych). I passed my candidacy examination with excellence in 2026.
 
-### Research experience
+2026
+:   [Doctoral studies in Research and Artificial Intelligence]{.record-title}
+    Colegio Universitario Científico de Datos · [Program overview](https://posgrados.cocid.edu.mx/doctorado-en-investigacion-e-inteligencia-artificial/)
 
-Add research appointments, collaborations, visits, projects, and grants here.
+2023
+:   [MSc in Computer Science, Artificial Intelligence]{.record-title}
+    Centro Nacional de Investigación y Desarrollo Tecnológico (CENIDET), Tecnológico Nacional de México. Honorable mention, 9.9/10.\
+    [Análisis acústico de voz para la identificación de sexo y categorización de edad, en múltiples idiomas y bajo ambientes no controlados](https://rinacional.tecnm.mx/handle/TecNM/6665){lang=es}\
+    Thesis advisor · Andrea Magadán Salazar
 
-### Publications and talks
+2019
+:   [BSc in Applied Mathematics]{.record-title}
+    Benemérita Universidad Autónoma de Puebla (BUAP).\
+    [Modelación de tratamientos para la metástasis ósea vía control óptimo (PDF)](https://www.fcfm.buap.mx/assets/docs/docencia/tesis/ma/EnriqueDiazOcampo.pdf){lang=es}\
+    Thesis advisors · Silvia Jerez Galiano and Jorge Velázquez Castro
 
-Add a compact academic record here, while keeping the detailed entries on the Publications page.
+## Research experience {.academic-records .chronology}
 
-### Download
+I collaborate with [Voice Collab.ai](https://www.voicecollab.us/team.php) on voice research and artificial intelligence. I also develop [scientific software](projects.qmd#featured-projects) for acoustic analysis and symbolic computation.
 
-[Download my one-page CV](files/Enrique_Diaz_Ocampo_CV.pdf){.btn .btn-primary}
+2025–2026
+:   [Bridge2AI-Voice · Dataset co-author]{.record-title}
+    My contributions include the [2025 release](https://physionet.org/content/b2ai-voice/2.0.1/) and the [adult and pediatric datasets](publications.qmd#research-datasets) published on PhysioNet in 2026.
+
+Jul–Oct 2023
+:   [University of South Florida · Research visit and consultancy]{.record-title}
+    In the Department of Otolaryngology at USF Health in Tampa, I automated audio processing and extracted acoustic features for machine learning studies of voice disorders.
+
+Jan–Apr 2020
+:   [Centro de Investigación en Matemáticas (CIMAT)]{.record-title}
+    Academic visit in mathematics.
+
+## Teaching
+
+I designed and teach COCID’s [Data Science with Python diploma program](https://cocid.mx/diplomado-ciencia-de-datos-python/). My [teaching experience](teaching.qmd#teaching-experience) also includes graduate courses in AI research methods and virtual and augmented reality, as well as undergraduate mathematics and statistics. I write [probability notes and projects in R](teaching.qmd#educational-materials) in Spanish.
+
+## Publications and talks
+
+My [journal articles](publications.qmd#publications) cover optimal control in mathematical biology, multilingual voice analysis and bioinformatics. My [2026 talks](publications.qmd#talks-2026) at UNAM’s AGATA seminar and the 59th National Congress of the Mexican Mathematical Society focused on singular integral operators and boundary value problems.
+
+## Awards and membership
+
+- **2023** · Inaugural [Eugene N. Myers International Paper Award](https://alahns.org/wp-content/uploads/2023/07/ALA-2023-Summer-Newsletter.pdf#page=4), American Laryngological Association.
+- Member of the Sociedad Matemática Mexicana (Mexican Mathematical Society).

@@ -41,7 +41,7 @@ footer.footer {
   border-top: 1px solid #dfe5ec;
 }
 
-/* Dates and their corresponding citations or presentations. */
+/* Dated entries on the publications, teaching and CV pages. */
 .academic-records dl {
   display: grid;
   grid-template-columns: 3rem minmax(0, 1fr);
@@ -49,7 +49,8 @@ footer.footer {
   margin-top: 1.25rem;
 }
 
-#talks-and-presentations dl {
+#talks-and-presentations dl,
+.chronology dl {
   grid-template-columns: 7rem minmax(0, 1fr);
 }
 
@@ -72,7 +73,7 @@ footer.footer {
   text-wrap: pretty;
 }
 
-.academic-records dd a {
+.academic-records:not(.chronology) dd a {
   display: inline-block;
 }
 
@@ -90,7 +91,89 @@ footer.footer {
   text-wrap: balance;
 }
 
+.cv-links p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+}
+
+.cv-links .btn {
+  background: var(--academic-blue);
+  border-color: var(--academic-blue);
+}
+
+.cv-links .btn:hover {
+  background: #225787;
+}
+
+#educational-materials li + li {
+  margin-top: 0.6rem;
+}
+
+.startup-example {
+  margin: 1rem 0 1.5rem;
+  padding: 1rem 1.25rem;
+  border-left: 3px solid var(--academic-gold);
+  background: var(--soft-background);
+  color: var(--academic-blue);
+}
+
+.startup-example p:first-child {
+  margin-bottom: 0.4rem;
+  font-size: 1.15rem;
+}
+
+.startup-example p:last-child {
+  margin-bottom: 0;
+}
+
+.startup-comparison {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 0.75rem 1rem;
+  align-items: center;
+  margin: 1.25rem 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.startup-comparison select {
+  min-width: 0;
+  padding: 0.2rem;
+  color: inherit;
+  border: 1px solid #8698aa;
+  background: white;
+}
+
+.startup-comparison progress {
+  width: 100%;
+  accent-color: var(--academic-blue);
+}
+
+.startup-comparison span:last-of-type,
+.startup-comparison output {
+  text-align: right;
+}
+
+.startup-comparison strong {
+  margin-left: 0.6rem;
+}
+
 @media (max-width: 575.98px) {
+  .startup-example {
+    padding: 1rem 0.75rem;
+  }
+
+  .startup-comparison {
+    grid-template-columns: 1fr auto;
+    grid-auto-flow: dense;
+    gap: 0.5rem;
+  }
+
+  .startup-comparison progress {
+    grid-column: 1 / -1;
+  }
+
   .academic-records dl {
     display: block;
   }
